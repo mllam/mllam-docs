@@ -1,0 +1,163 @@
+papers:
+  - title: 'CRPS-LAM: Probabilistic Regional Weather Forecasting with Continuous Ranked Probability
+      Score'
+    authors:
+    - Erik Larsson
+    - Joel Oskarsson
+    - Tomas Landelius
+    - Fredrik Lindsten
+    year: 2026
+    category: core
+    status: preprint
+    venue: arXiv (v3)
+    description: Introduces a probabilistic limited-area weather forecasting model trained with
+      a Continuous Ranked Probability Score objective, enabling efficient ensemble generation in
+      a single forward pass while retaining fine-scale forecast details.
+    relation: Benchmarks regional ensemble generation against Diffusion-LAM, a Neural-LAM extension.
+    paper_url: https://arxiv.org/abs/2510.09484v3
+    earlier_version_url: https://arxiv.org/abs/2510.09484v1
+
+  - title: 'Building Machine Learning Limited Area Models: Kilometer-Scale Weather Forecasting in
+      Realistic Settings'
+    authors:
+    - Simon Adamov
+    - Joel Oskarsson
+    - Leif Denby
+    - Tomas Landelius
+    - Kasper Hintz
+    - Simon Christiansen
+    - Irene Schicker
+    - Carlos Osuna
+    - Fredrik Lindsten
+    - Oliver Fuhrer
+    - Sebastian Schemm
+    year: 2025
+    category: core
+    status: preprint
+    venue: arXiv
+    description: Presents a framework for kilometer-scale machine learning limited-area models with
+      flexible boundary forcing, specialized graph constructions, and multi-step rollout training
+      for realistic regional weather forecasting.
+    relation: Uses the Neural-LAM development code for kilometer-scale forecasting.
+    paper_url: https://arxiv.org/abs/2504.09340
+    code_url: https://github.com/joeloskarsson/neural-lam-dev
+
+  - title: 'Diffusion-LAM: Probabilistic Limited Area Weather Forecasting with Diffusion'
+    authors:
+    - Erik Larsson
+    - Joel Oskarsson
+    - Tomas Landelius
+    - Fredrik Lindsten
+    year: 2025
+    category: core
+    status: workshop
+    venue: ICLR 2025 Workshop on Tackling Climate Change with Machine Learning
+    description: Introduces a diffusion-based probabilistic model for limited-area weather forecasting
+      that generates ensembles while preserving fine-scale spatial details in regional forecasts.
+    relation: Probabilistic limited-area forecasting approach built on the Neural-LAM codebase
+    paper_url: https://arxiv.org/abs/2502.07532
+
+  - title: Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks
+    authors:
+    - Joel Oskarsson
+    - Tomas Landelius
+    - Marc Peter Deisenroth
+    - Fredrik Lindsten
+    year: 2024
+    category: core
+    status: published
+    venue: Advances in Neural Information Processing Systems (NeurIPS 2024)
+    description: Introduces Graph-EFM, a probabilistic weather forecasting model that combines a
+      latent-variable formulation with hierarchical graph neural networks to efficiently generate
+      spatially coherent forecast ensembles.
+    relation: Probabilistic extension of Neural-LAM using hierarchical graph neural networks
+    paper_url: https://arxiv.org/abs/2406.04759
+    code_url: https://github.com/mllam/neural-lam/tree/prob_model_lam
+
+  - title: Graph-based Neural Weather Prediction for Limited Area Modeling
+    authors:
+    - Joel Oskarsson
+    - Tomas Landelius
+    - Fredrik Lindsten
+    year: 2023
+    category: core
+    status: workshop
+    venue: NeurIPS 2023 Workshop on Tackling Climate Change with Machine Learning
+    description: Introduces a graph-based neural weather prediction approach for limited-area modeling,
+      using a multi-scale hierarchical architecture and evaluating it on the Nordic region.
+    relation: Original Neural-LAM paper
+    paper_url: https://arxiv.org/abs/2309.17370
+    code_url: https://github.com/mllam/neural-lam/tree/ccai_paper_2023
+
+  - title: 'Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting'
+    authors:
+    - Daniel Holmberg
+    - Joel Oskarsson
+    - Erik Wikingsson
+    - Fredrik Lindsten
+    - Teemu Roos
+    year: 2026
+    category: community
+    status: published
+    venue: NeurIPS 2026
+    description: Generates ensembles of global and regional ocean forecasts using a graph restricted
+      to ocean points.
+    relation: Adapts Neural-LAM to ocean grids and uses MLLAM Data Prep.
+    paper_url: https://arxiv.org/abs/2605.15470
+    code_url: https://github.com/deinal/njord
+
+  - title: Graph-based Neural Space Weather Forecasting
+    authors:
+    - Daniel Holmberg
+    - Ivan Zaitsev
+    - Markku Alho
+    - Ioanna Bouri
+    - Fanni Franssila
+    - Haewon Jeong
+    - Minna Palmroth
+    - Teemu Roos
+    year: 2025
+    category: community
+    status: workshop
+    venue: NeurIPS 2025 Workshop on Machine Learning and the Physical Sciences
+    description: Introduces a graph-based neural emulator for forecasting near-Earth space conditions
+      from upstream solar-wind data, with deterministic and ensemble forecasts for uncertainty estimation.
+    relation: SpaceCast research project whose code is based on Neural-LAM
+    paper_url: https://arxiv.org/abs/2509.19605
+    code_url: https://github.com/fmihpc/spacecast
+
+  - title: Hierarchical Graph Networks for Accurate Weather Forecasting via Lightweight Training
+    authors:
+    - Thomas Bailie
+    - S. Karthik Mukkavilli
+    - Varvara Vetrova
+    - Yun Sing Koh
+    year: 2025
+    category: community
+    status: preprint
+    venue: arXiv
+    description: Introduces HiFlowCast and HiAntFlow, hierarchical graph neural network models that
+      preserve global information across scales and incorporate physics-related information while
+      reducing training costs.
+    relation: Implementation builds on a fork of Neural-LAM
+    paper_url: https://arxiv.org/abs/2510.22094
+
+  - title: Valid Error Bars for Neural Weather Models using Conformal Prediction
+    authors:
+    - Vignesh Gopakumar
+    - Joel Oskarsson
+    - Ander Gray
+    - Lorenzo Zanisi
+    - Stanislas Pamela
+    - Daniel Giles
+    - Matt Kusner
+    - Marc Peter Deisenroth
+    year: 2024
+    category: community
+    status: workshop
+    venue: ICML Workshop on Machine Learning for Earth System Modeling
+    description: Develops a model-agnostic conformal prediction framework for estimating calibrated
+      uncertainty bounds in neural weather forecasts, demonstrated on a limited-area model for the
+      Nordic region.
+    relation: Evaluates conformal prediction on Hi-LAM forecasts for the Nordic region.
+    paper_url: https://arxiv.org/abs/2406.14483
